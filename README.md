@@ -1,4 +1,4 @@
-<h1 align="center">👨‍💻 Abhishek Pyakurel</h1>
+<h1 align="center">👨‍💻 (dark_alaric)Abhishek Pyakurel</h1>
 
 <p align="center">
   <b>Junior Full-Stack Developer</b> · React · Next.js · Node.js · TypeScript · React Native
